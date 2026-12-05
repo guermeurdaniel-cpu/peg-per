@@ -3,27 +3,27 @@
     "isin": "QS0009080720",
     "label": "Amundi Label Monetaire ESR - F",
     "scope": "PEG+PER",
-    "value": 1322.6253,
+    "value": 1322.7159,
     "currency": "EUR",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "status": "ok"
   },
   "QS0009099829": {
     "isin": "QS0009099829",
     "label": "Amundi Protect 90 ESR",
     "scope": "PEG+PER",
-    "value": 119.57,
+    "value": 119.71,
     "currency": "EUR",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok"
   },
   "QS0009080746": {
     "isin": "QS0009080746",
     "label": "Amundi Label Equilibre ESR - F",
     "scope": "PEG+PER",
-    "value": 323.89,
+    "value": 324.98,
     "currency": "EUR",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok"
   },
   "QS0009122746": {
@@ -39,27 +39,27 @@
     "isin": "QS0009080175",
     "label": "Amundi Actions Internationales ESR - F",
     "scope": "PEG+PER",
-    "value": 40.62,
+    "value": 40.81,
     "currency": "EUR",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok"
   },
   "QS0009102334": {
     "isin": "QS0009102334",
     "label": "Amundi Label Harmonie Solidaire ESR - F",
     "scope": "PEG+PER",
-    "value": 14.63,
+    "value": 14.66,
     "currency": "EUR",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok"
   },
   "QS0009116219": {
     "isin": "QS0009116219",
     "label": "Amundi Convictions ESR - F (C)",
     "scope": "PER",
-    "value": 228.4,
+    "value": 229.63,
     "currency": "EUR",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok"
   }
 }
